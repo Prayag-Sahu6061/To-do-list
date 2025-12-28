@@ -1,0 +1,6 @@
+1)maths
+2)python
+3)mechanical
+4)physics
+5)electrical
+6)evs
